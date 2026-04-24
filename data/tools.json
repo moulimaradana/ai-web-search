@@ -1,0 +1,1649 @@
+[
+  {
+    "name": "Khoj",
+    "url": "https://github.com/khoj-ai/khoj",
+    "date": "2021-04-04",
+    "commit_url": "https://github.com/khoj-ai/khoj/commit/0ef549570139495f694265259432870fb5bffa6d",
+    "preview_type": "Demo",
+    "preview_url": "https://app.khoj.dev",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "An AI personal assistant for your digital life. It helps you find and use information from your notes, documents, and the web."
+  },
+  {
+    "name": "Researcher",
+    "url": "https://github.com/VikParuchuri/researcher",
+    "date": "2022-12-20",
+    "commit_url": "https://github.com/VikParuchuri/researcher/commit/9ef2793dbeeb75a871ac9a171f77b50f1ed00acf",
+    "preview_type": "Screenshot",
+    "preview_url": "https://raw.githubusercontent.com/VikParuchuri/researcher/9ce649b83e51d201d3f00d4ceb1191ebff843ec8/images/screen2.png",
+    "license": "Open Source",
+    "tags": [
+      "Search",
+      "Agent"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Chat UI",
+    "url": "https://github.com/huggingface/chat-ui",
+    "date": "2023-02-17",
+    "commit_url": "https://github.com/huggingface/chat-ui/commit/11dbfc8fb81bcfb1857b10fff56dddaac4530463",
+    "preview_type": "Demo",
+    "preview_url": "https://huggingface.co/chat/",
+    "license": "Open Source",
+    "tags": [
+      "Chat"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Clarity AI",
+    "url": "https://github.com/mckaywrigley/clarity-ai",
+    "date": "2023-02-19",
+    "commit_url": "https://github.com/mckaywrigley/clarity-ai/commit/868b5259d91aad797a08a19284666666666666a47f71c3c7",
+    "preview_type": "Screenshot",
+    "preview_url": "https://raw.githubusercontent.com/mckaywrigley/clarity-ai/5a33db140d253f47da3f07ad1475938c14dfda45/public/screenshot.png",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "KoboldCpp",
+    "url": "https://github.com/LostRuins/koboldcpp",
+    "date": "2023-03-10",
+    "commit_url": "https://github.com/LostRuins/koboldcpp/commit/26c084662903ddaca19bef982831bfb0856e8257",
+    "preview_type": "Demo",
+    "preview_url": "https://lite.koboldai.net",
+    "license": "Open Source",
+    "tags": [
+      "Local"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "WebPilot",
+    "url": "https://github.com/webpilot-ai/Webpilot",
+    "date": "2023-04-18",
+    "commit_url": "https://github.com/webpilot-ai/Webpilot/commit/ed9f5b2dd0a584a010a1949fe198a808679c311f",
+    "preview_type": "Demo",
+    "preview_url": "https://www.webpilot.ai/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "GPT Researcher",
+    "url": "https://github.com/assafelovic/gpt-researcher",
+    "date": "2023-05-12",
+    "commit_url": "https://github.com/assafelovic/gpt-researcher/commit/e983f3a0d3e45ced42c0d309244a17cebfba32f4",
+    "preview_type": "Homepage",
+    "preview_url": "https://gptr.dev/",
+    "license": "Open Source",
+    "tags": [
+      "Search",
+      "Agent"
+    ],
+    "description": "An autonomous agent designed for comprehensive online research on any given topic."
+  },
+  {
+    "name": "AnythingLLM",
+    "url": "https://github.com/Mintplex-Labs/anything-llm",
+    "date": "2023-06-04",
+    "commit_url": "https://github.com/Mintplex-Labs/anything-llm/commit/27c58541bd555b8b9791ed6e2d8d7bdb252230ca",
+    "preview_type": "Homepage",
+    "preview_url": "https://anythingllm.com/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "A full-stack application that turns any document, file, or content into a private local LLM-powered assistant."
+  },
+  {
+    "name": "Newelle",
+    "url": "https://github.com/qwersyk/Newelle",
+    "date": "2023-06-11",
+    "commit_url": "https://github.com/qwersyk/Newelle/commit/f38a98c782c8acdc2822f245430f08691723975e",
+    "preview_type": "Video",
+    "preview_url": "https://github.com/user-attachments/assets/7ef1d46a-aa21-4ad4-90f6-517cac9bee00",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Open WebUI",
+    "url": "https://github.com/open-webui/open-webui",
+    "date": "2023-10-07",
+    "commit_url": "https://github.com/open-webui/open-webui/commit/5cd4946df2f1da6caeb100f993add7b7e02343a5",
+    "preview_type": "Homepage",
+    "preview_url": "https://openwebui.com/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "A user-friendly WebUI for LLMs, including support for Ollama and OpenAI-compatible APIs."
+  },
+  {
+    "name": "Limopola",
+    "url": "https://github.com/jacobbergdahl/limopola",
+    "date": "2023-10-11",
+    "commit_url": "https://github.com/jacobbergdahl/limopola/commit/5b3cbd8be3886c00206eb59087a6c5effd4a32a8",
+    "preview_type": "Video",
+    "preview_url": "https://github.com/user-attachments/assets/039f39ad-3a6f-4b68-8995-6c83e010e8c3",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "MiniSearch",
+    "url": "https://github.com/felladrin/MiniSearch",
+    "date": "2023-10-15",
+    "commit_url": "https://github.com/felladrin/MiniSearch/commit/ca5fb23c251d8392a4f2a5338fc9509ee1b05fde",
+    "preview_type": "Demo",
+    "preview_url": "https://felladrin-minisearch.hf.space/",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "AIlice",
+    "url": "https://github.com/myshell-ai/AIlice",
+    "date": "2023-10-16",
+    "commit_url": "https://github.com/myshell-ai/AIlice/commit/77eb21bed0c808a9c14ea229a9e24f61557b02f9",
+    "preview_type": "Demo",
+    "preview_url": "https://kragent.ai/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Lepton Search",
+    "url": "https://github.com/leptonai/search_with_lepton",
+    "date": "2024-01-23",
+    "commit_url": "https://github.com/leptonai/search_with_lepton/commit/f8da729364223b92beeca892417ced1ae55e6cd9",
+    "preview_type": "Demo",
+    "preview_url": "https://search.lepton.run/",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Heurist Search",
+    "url": "https://github.com/heurist-network/gpt-search-web",
+    "date": "2024-01-30",
+    "commit_url": "https://github.com/heurist-network/gpt-search-web/commit/efeaefaa9a251b324a3ca381db36c04e1671425f",
+    "preview_type": "Demo",
+    "preview_url": "https://search.heurist.ai/",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "LLM Answer Engine",
+    "url": "https://github.com/developersdigest/llm-answer-engine",
+    "date": "2024-03-07",
+    "commit_url": "https://github.com/developersdigest/llm-answer-engine/commit/bd0a904e99209139c23c01b1ac4715c57826d555",
+    "preview_type": "Video",
+    "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjVodHcyZWd0MDJtd2RiN2xqbGdtOTdrYzZiMnhlMmZidDRzYm15dSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PXkHjFlbgty03C6TAL/giphy.gif",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Search with AI",
+    "url": "https://github.com/yokingma/search_with_ai",
+    "date": "2024-03-08",
+    "commit_url": "https://github.com/yokingma/search_with_ai/commit/1653232d2d724ae510155364dd3998f682999f71",
+    "preview_type": "Demo",
+    "preview_url": "https://isou.chat/",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "LLocalSearch",
+    "url": "https://github.com/nilsherzig/LLocalSearch",
+    "date": "2024-03-29",
+    "commit_url": "https://github.com/nilsherzig/LLocalSearch/commit/2817271898efaf3258ddfc1f27240ca507bb6fd0",
+    "preview_type": "Video",
+    "preview_url": "https://github.com/nilsherzig/LLocalSearch/assets/72463901/e13e2531-05a8-40af-8551-965ed9d24eb4",
+    "license": "Open Source",
+    "tags": [
+      "Search",
+      "Local"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Morphic",
+    "url": "https://github.com/miurla/morphic",
+    "date": "2024-04-06",
+    "commit_url": "https://github.com/miurla/morphic/commit/1eaed10ea5ef3c72e7970b24a4bd8ad0ac747581",
+    "preview_type": "Demo",
+    "preview_url": "https://www.morphic.sh/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "An AI-powered search engine that provides deep, structured answers with citations."
+  },
+  {
+    "name": "Perplexica",
+    "url": "https://github.com/ItzCrazyKns/Perplexica",
+    "date": "2024-04-09",
+    "commit_url": "https://github.com/ItzCrazyKns/Perplexica/commit/d1c74c861e669325d2b5dbe07c0745bd235655b9",
+    "preview_type": "Video",
+    "preview_url": "https://github.com/ItzCrazyKns/Perplexica/blob/10c5ac107684bda6eb9fc5ce34751b6c80fb6b8c/.assets/perplexica-preview.gif",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "An open-source AI search engine that uses multiple LLMs and search engines to provide the best results."
+  },
+  {
+    "name": "STORM",
+    "url": "https://github.com/stanford-oval/storm",
+    "date": "2024-04-09",
+    "commit_url": "https://github.com/stanford-oval/storm/commit/121d3726989ddf11ba134d8efbfe46b8d3f5f50a",
+    "preview_type": "Demo",
+    "preview_url": "http://storm.genie.stanford.edu/",
+    "license": "Open Source",
+    "tags": [
+      "Agent"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Farfalle",
+    "url": "https://github.com/rashadphz/farfalle",
+    "date": "2024-04-25",
+    "commit_url": "https://github.com/rashadphz/farfalle/commit/327e4d09f9f618a13a41997e2eb5cf3f0602029d",
+    "preview_type": "Demo",
+    "preview_url": "https://www.farfalle.dev/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Perplexed",
+    "url": "https://github.com/philfung/perplexed",
+    "date": "2024-05-03",
+    "commit_url": "https://github.com/philfung/perplexed/commit/466866b780cc3b5d0ef9633f888fab3d1813f64f",
+    "preview_type": "Demo",
+    "preview_url": "https://d37ozmhmvu2kcg.cloudfront.net/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Cherry Studio",
+    "url": "https://github.com/CherryHQ/cherry-studio",
+    "date": "2024-05-14",
+    "commit_url": "https://github.com/CherryHQ/cherry-studio/commit/a792cd8dd53c82f0a4eb2f4028cf4d748cd76ed2",
+    "preview_type": "Homepage",
+    "preview_url": "https://cherry-ai.com/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "LLocal",
+    "url": "https://github.com/kartikm7/llocal",
+    "date": "2024-05-17",
+    "commit_url": "https://github.com/kartikm7/llocal/commit/21c6740e8eeabe772e19de31e81f4cde7bc2fdae",
+    "preview_type": "Homepage",
+    "preview_url": "https://www.llocal.in/",
+    "license": "Open Source",
+    "tags": [
+      "Local"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Fyin",
+    "url": "https://github.com/shadowfax92/Fyin",
+    "date": "2024-05-17",
+    "commit_url": "https://github.com/shadowfax92/Fyin/commit/5c53ebf0011f660f205af1948ca878f84f184309",
+    "preview_type": "Homepage",
+    "preview_url": "https://fyin.app/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Mistral Perflexity AI",
+    "url": "https://huggingface.co/spaces/ginigen/Mistral-Perflexity/tree/main",
+    "date": "2024-05-18",
+    "commit_url": "https://huggingface.co/spaces/ginigen/Mistral-Perflexity/commit/d8a3c5319a786c084183a8343a5e842bc2baea02",
+    "preview_type": "Demo",
+    "preview_url": "https://huggingface.co/spaces/ginigen/Mistral-Perflexity",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Turboseek",
+    "url": "https://github.com/Nutlope/turboseek",
+    "date": "2024-05-28",
+    "commit_url": "https://github.com/Nutlope/turboseek/commit/36eff59936ea374e2ca569023c1bc2863d6b546e",
+    "preview_type": "Demo",
+    "preview_url": "https://www.turboseek.io/",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "OperativeAI",
+    "url": "https://github.com/vincentdnl/operativeai",
+    "date": "2024-05-30",
+    "commit_url": "https://github.com/vincentdnl/operativeai/commit/6ba6dcc5a73eb6d7e939c921bff39c308e973d3c",
+    "preview_type": "Screenshot",
+    "preview_url": "https://github.com/vincentdnl/operativeai/assets/6394786/7234931f-372a-464e-90c0-0bea478f547e",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Sensei",
+    "url": "https://github.com/jjleng/sensei",
+    "date": "2024-06-14",
+    "commit_url": "https://github.com/jjleng/sensei/commit/a03394ccb84df3a884f4055d674382cb319aee13",
+    "preview_type": "Demo",
+    "preview_url": "https://www.heysensei.app/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "SearchPhi",
+    "url": "https://github.com/AstraBert/SearchPhi",
+    "date": "2024-07-27",
+    "commit_url": "https://github.com/AstraBert/SearchPhi/commit/471080a3d3519b5399c929c6b5e1ae820a2db1e1",
+    "preview_type": "Homepage",
+    "preview_url": "https://astrabert.github.io/SearchPhi/",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "MindSearch",
+    "url": "https://github.com/InternLM/mindsearch",
+    "date": "2024-07-28",
+    "commit_url": "https://github.com/InternLM/MindSearch/commit/d3c5ea416acbfc4c994729218540207e688d5480",
+    "preview_type": "Video",
+    "preview_url": "https://github.com/user-attachments/assets/44ffe4b9-be26-4b93-a77b-02fed16e33fe",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "SurfSense",
+    "url": "https://github.com/MODSetter/SurfSense",
+    "date": "2024-07-31",
+    "commit_url": "https://github.com/MODSetter/SurfSense/commit/55332d1ddb4f6f660c5de2e23b3bc052c1b147cc",
+    "preview_type": "Homepage",
+    "preview_url": "https://www.surfsense.net/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "OpenPerplex",
+    "url": "https://github.com/YassKhazzan/openperplex_backend_os",
+    "date": "2024-08-03",
+    "commit_url": "https://github.com/YassKhazzan/openperplex_backend_os/commit/d34d515bb3c93bf306a24387404d5a0544b0bbd4",
+    "preview_type": "Demo",
+    "preview_url": "https://openperplex.com/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Pravah",
+    "url": "https://github.com/jayshah5696/pravah",
+    "date": "2024-08-06",
+    "commit_url": "https://github.com/jayshah5696/pravah/commit/0443a0cd27f2521c3a461d5eee24524cb4c01376",
+    "preview_type": "Video",
+    "preview_url": "https://raw.githubusercontent.com/jayshah5696/pravah/0b546b9487acf43bca38e89772aada103a347e45/assets/demo.gif",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Scira",
+    "url": "https://github.com/zaidmukaddam/scira",
+    "date": "2024-08-07",
+    "commit_url": "https://github.com/zaidmukaddam/scira/commit/73c88cf4c5872119c3a3f15a481e072ca74141c0",
+    "preview_type": "Demo",
+    "preview_url": "https://scira.ai/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "LocalPlexity",
+    "url": "https://github.com/legraphista/localplexity",
+    "date": "2024-08-08",
+    "commit_url": "https://github.com/legraphista/localplexity/commit/4151f4b5cee2fbcb66c9792840d3c279d7475216",
+    "preview_type": "Demo",
+    "preview_url": "https://localplexity.pages.dev/",
+    "license": "Open Source",
+    "tags": [
+      "Local"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "LLM Websearch",
+    "url": "https://github.com/Jay4242/llm-websearch",
+    "date": "2024-09-01",
+    "commit_url": "https://github.com/Jay4242/llm-websearch/commit/8798704eca2e9ba6f8ab29a6aefbe6a98339289a",
+    "preview_type": "Walkthrough",
+    "preview_url": "https://www.reddit.com/r/LocalLLaMA/comments/1ewdhfe/my_hobbyistlevel_websearch_gemma_2_2b_searx_bash/",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Looq",
+    "url": "https://github.com/radityaharya/looq",
+    "date": "2024-09-07",
+    "commit_url": "https://github.com/radityaharya/looq/commit/2568fdafc9aa1913f03450ed9670443714add463",
+    "preview_type": "Screenshot",
+    "preview_url": "https://raw.githubusercontent.com/radityaharya/looq/95c7faff3245fc153e0aea8f8d415efbaa80ce8a/preview.png",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Search With Alisia",
+    "url": "https://github.com/shivvamm/Search-With-Aisia",
+    "date": "2024-09-07",
+    "commit_url": "https://github.com/shivvamm/Search-With-Aisia/commit/b3b1969ef0346ba802b2f2cc5ddaf338679c40dd",
+    "preview_type": "Demo",
+    "preview_url": "https://searchwithalisia.netlify.app/",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Sidekick",
+    "url": "https://github.com/johnbean393/Sidekick",
+    "date": "2024-10-04",
+    "commit_url": "https://github.com/johnbean393/Sidekick/commit/99c17d8aa1d26d63b49f85319e6c895794e1d9e1",
+    "preview_type": "Homepage",
+    "preview_url": "https://johnbean393.github.io/Sidekick/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "MyDeviceAI",
+    "url": "https://github.com/navedmerchant/MyDeviceAI",
+    "date": "2024-10-06",
+    "commit_url": "https://github.com/navedmerchant/MyDeviceAI/commit/7413526543195dfb9b8ff96e61664c40fc64ecc5",
+    "preview_type": "Homepage",
+    "preview_url": "https://apps.apple.com/us/app/mydeviceai/id6736578281",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Ask.py",
+    "url": "https://github.com/pengfeng/ask.py",
+    "date": "2024-10-17",
+    "commit_url": "https://github.com/pengfeng/ask.py/commit/ad2beb3bca5c63f655425fa6771a38771526c188",
+    "preview_type": "Demo",
+    "preview_url": "https://huggingface.co/spaces/LeetTools/AskPy",
+    "license": "Open Source",
+    "tags": [
+      "Chat"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "VSA",
+    "url": "https://github.com/cnzzx/VSA",
+    "date": "2024-10-24",
+    "commit_url": "https://github.com/cnzzx/VSA/commit/f0cd685160ea113fb5b67e5a57ccfbef2d62742d",
+    "preview_type": "Homepage",
+    "preview_url": "https://cnzzx.github.io/VSA/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "MemFree",
+    "url": "https://github.com/memfreeme/memfree",
+    "date": "2024-10-28",
+    "commit_url": "https://github.com/memfreeme/memfree/commit/40dbf27a7b8f5709d39fd6df6748cbf765ab0d52",
+    "preview_type": "Homepage",
+    "preview_url": "https://www.memfree.me/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Perplexideez",
+    "url": "https://github.com/brunostjohn/perplexideez",
+    "date": "2024-11-04",
+    "commit_url": "https://github.com/brunostjohn/perplexideez/commit/60080b84834d3293ba002ef72cb5895599384d03",
+    "preview_type": "Screenshot",
+    "preview_url": "https://raw.githubusercontent.com/brunostjohn/perplexideez/8961078bc60a9508b5d06e5da0af7eea8896e99a/assets/browser.png",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Chat WebUI",
+    "url": "https://github.com/Toy-97/Chat-WebUI",
+    "date": "2024-11-08",
+    "commit_url": "https://github.com/Toy-97/Chat-WebUI/commit/7c217ba1e0ba51bf025b0212d65437667da2006e",
+    "preview_type": "Screenshot",
+    "preview_url": "https://github.com/user-attachments/assets/39b795a5-f7e4-4b55-bf6b-6d380587e452",
+    "license": "Open Source",
+    "tags": [
+      "Chat"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Automated AI Web Researcher",
+    "url": "https://github.com/TheBlewish/Automated-AI-Web-Researcher-Ollama",
+    "date": "2024-11-20",
+    "commit_url": "https://github.com/TheBlewish/Automated-AI-Web-Researcher-Ollama/commit/7a221ee448aad5ea6a5929af980f183c1df3ff9e",
+    "preview_type": "Video",
+    "preview_url": "https://www.youtube.com/watch?v=hS7Q1B8N1mQ",
+    "license": "Open Source",
+    "tags": [
+      "Search",
+      "Agent"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "SootiAI",
+    "url": "https://github.com/sooti/sootiAI",
+    "date": "2024-12-05",
+    "commit_url": "https://github.com/sooti/sootiAI/commit/8c503722df8d60bb9d265c75c51cc94dcb75d5aa",
+    "preview_type": "Screenshot",
+    "preview_url": "https://github.com/user-attachments/assets/6b7e68f5-8a71-46b7-b333-37c1a39c4646",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Local Deep Researcher",
+    "url": "https://github.com/langchain-ai/local-deep-researcher",
+    "date": "2024-12-06",
+    "commit_url": "https://github.com/langchain-ai/local-deep-researcher/commit/037545a85f6d941897d48eff1f67be566deb9656",
+    "preview_type": "Video",
+    "preview_url": "https://github.com/user-attachments/assets/02084902-f067-4658-9683-ff312cab7944",
+    "license": "Open Source",
+    "tags": [
+      "Search",
+      "Agent",
+      "Local"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "RAGify Search",
+    "url": "https://github.com/pcastiglione99/RAGify-Search",
+    "date": "2024-12-13",
+    "commit_url": "https://github.com/pcastiglione99/RAGify-Search/commit/19ff4b3d18ffac49598d50e35ddc2415545c7059",
+    "preview_type": "Video",
+    "preview_url": "https://raw.githubusercontent.com/pcastiglione99/RAGify-Search/1ec60aca30b4cb232006d61d9d73200d0072c399/RAGify.gif",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "LeetTools",
+    "url": "https://github.com/leettools-dev/leettools",
+    "date": "2024-12-19",
+    "commit_url": "https://github.com/leettools-dev/leettools/commit/aa54edecaf2326ca4d4189887da8fc90c483f97b",
+    "preview_type": "Walkthrough",
+    "preview_url": "https://www.reddit.com/r/LocalLLaMA/comments/1i1de3o/ai_search_assistant_with_local_model_and/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Scourhead",
+    "url": "https://github.com/zachrattner/scourhead",
+    "date": "2024-12-30",
+    "commit_url": "https://github.com/zachrattner/scourhead/commit/069643d861dfbc7119f0fc26fefbe1c84c0c2e00",
+    "preview_type": "Homepage",
+    "preview_url": "https://scourhead.com",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "WebRover",
+    "url": "https://github.com/hrithikkoduri/WebRover",
+    "date": "2025-01-14",
+    "commit_url": "https://github.com/hrithikkoduri/WebRover/commit/aa513581fa154d532baeed8cc43e8873418460bf",
+    "preview_type": "Video",
+    "preview_url": "https://github.com/user-attachments/assets/325c6c55-9384-4939-a912-3b1d13635799",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Jina DeepResearch",
+    "url": "https://github.com/jina-ai/node-DeepResearch",
+    "date": "2025-01-26",
+    "commit_url": "https://github.com/jina-ai/node-DeepResearch/commit/91f1cbcb9712f74d46853bad655c262be19e1e36",
+    "preview_type": "Video",
+    "preview_url": "https://raw.githubusercontent.com/jina-ai/node-DeepResearch/282de3f245a57911c6e86a11949bf0d9cbcd2102/demo.gif",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Open Deep Research",
+    "url": "https://github.com/nickscamara/open-deep-research",
+    "date": "2025-02-03",
+    "commit_url": "https://github.com/nickscamara/open-deep-research/commit/ce6a7aa69be02add99b26ae3f4d11f0680596862",
+    "preview_type": "Screenshot",
+    "preview_url": "https://raw.githubusercontent.com/nickscamara/open-deep-research/b7ed942daf9c2147e8e2aa5f55d6c23a7f25e640/public/open-deep-researched-pic.png",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Local Deep Research",
+    "url": "https://github.com/LearningCircuit/local-deep-research",
+    "date": "2025-02-09",
+    "commit_url": "https://github.com/LearningCircuit/local-deep-research/commit/188b9720fda1cb330a288a3d9df5931aa01dd5d3",
+    "preview_type": "Video",
+    "preview_url": "https://www.youtube.com/watch?v=0ISreg9q0p0",
+    "license": "Open Source",
+    "tags": [
+      "Search",
+      "Local"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "NanoSage",
+    "url": "https://github.com/masterFoad/NanoSage",
+    "date": "2025-02-09",
+    "commit_url": "https://github.com/masterFoad/NanoSage/commit/1fff9f64b4d8317e678216135d7b5540aeff28d5",
+    "preview_type": "Walkthrough",
+    "preview_url": "https://www.reddit.com/r/LocalLLaMA/comments/1ilpkke/i_built_nanosage_a_deep_research_local_assistant/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "RabbitHoles",
+    "url": "https://github.com/AsyncFuncAI/rabbitholes",
+    "date": "2025-02-14",
+    "commit_url": "https://github.com/AsyncFuncAI/rabbitholes/commit/95bd64f31d60a2ecb13f2ef3830ada248bd57f97",
+    "preview_type": "Demo",
+    "preview_url": "https://rabbitholes.dojoma.ai/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "DeepChat",
+    "url": "https://github.com/ThinkInAIXYZ/deepchat",
+    "date": "2025-02-19",
+    "commit_url": "https://github.com/ThinkInAIXYZ/deepchat/commit/74ad4ecea448679f351825b52e1438cbb8a79c62",
+    "preview_type": "Homepage",
+    "preview_url": "https://deepchat.thinkinai.xyz/",
+    "license": "Open Source",
+    "tags": [
+      "Chat"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "U14 Deep Research",
+    "url": "https://github.com/u14app/deep-research",
+    "date": "2025-02-25",
+    "commit_url": "https://github.com/u14app/deep-research/commit/7c52afc6f6b38e6412f83780708a3a03124024c9",
+    "preview_type": "Demo",
+    "preview_url": "https://research.u14.app/",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "LlamaResearcher",
+    "url": "https://github.com/AstraBert/llama-4-researcher",
+    "date": "2025-04-06",
+    "commit_url": "https://github.com/AstraBert/llama-4-researcher/commit/012bbe52f2147649314b67507e3f92b851dccdd4",
+    "preview_type": "Demo",
+    "preview_url": "https://app.llamaresearcher.com/",
+    "license": "Open Source",
+    "tags": [
+      "Search",
+      "Agent"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "DeerFlow",
+    "url": "https://github.com/bytedance/deer-flow",
+    "date": "2025-04-09",
+    "commit_url": "https://github.com/bytedance/deer-flow/commit/03798ded08d4885e3377918f60abf66ae1ac7156",
+    "preview_type": "Homepage",
+    "preview_url": "https://deerflow.tech/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "ChatLima",
+    "url": "https://github.com/brooksy4503/chatlima",
+    "date": "2025-04-26",
+    "commit_url": "https://github.com/brooksy4503/chatlima/commit/f035a85d353d766b5465f0b4e294c5386b3d49cc",
+    "preview_type": "Demo",
+    "preview_url": "https://chatlima.com/",
+    "license": "Open Source",
+    "tags": [
+      "Chat"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Spy Search",
+    "url": "https://github.com/JasonHonKL/spy-search",
+    "date": "2025-05-10",
+    "commit_url": "https://github.com/JasonHonKL/spy-search/commit/23496d0c70cc02c498ec5443993b54613b2274b9",
+    "preview_type": "Video",
+    "preview_url": "https://www.youtube.com/watch?v=JsYQGQou3sM",
+    "license": "Open Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Gemini Fullstack LangGraph",
+    "url": "https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart",
+    "date": "2025-05-22",
+    "commit_url": "https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart/commit/abd44038584492f0c874b7255e119c558e2e6e3b",
+    "preview_type": "Screenshot",
+    "preview_url": "https://raw.githubusercontent.com/google-gemini/gemini-fullstack-langgraph-quickstart/5a8f89a9de6de8fc1930696706e321c001144ed4/app.png",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "LLM Pigeon",
+    "url": "https://github.com/permaevidence/LLM-Pigeon",
+    "date": "2025-06-06",
+    "commit_url": "https://github.com/permaevidence/LLM-Pigeon/commit/1c604bf9676ada2abdb662d42ce37642dbf2f1d5",
+    "preview_type": "Walkthrough",
+    "preview_url": "https://www.reddit.com/r/LocalLLaMA/comments/1moxqht/free_open_source_no_data_collected_app_done_as_a/",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Ubiquit\u00e9",
+    "url": "https://github.com/edoigtrd/ubiquite",
+    "date": "2025-10-03",
+    "commit_url": "https://github.com/edoigtrd/ubiquite/commit/74c87b6b1c6a44b4865691fe2255e001c185144",
+    "preview_type": "Screenshot",
+    "preview_url": "https://raw.githubusercontent.com/edoigtrd/ubiquite/ddf78e211c966df6de07b6e565017bf62455f086/assets/map-tool.png",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Lorph",
+    "url": "https://github.com/AL-MARID/Lorph",
+    "date": "2026-02-05",
+    "commit_url": "https://github.com/AL-MARID/Lorph/commit/40682beb836ae38a7a5f4e8e212cae91a1c3cd4b",
+    "preview_type": "Screenshot",
+    "preview_url": "https://raw.githubusercontent.com/AL-MARID/Lorph/2b37c8a043f1433506157d92a594b6e67469d090/images/Lorph1.webp",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Verity",
+    "url": "https://github.com/rupeshs/verity",
+    "date": "2026-02-08",
+    "commit_url": "https://github.com/rupeshs/verity/commit/6f1acfe0be074e12272089fcdeee8215e426adab",
+    "preview_type": "Screenshot",
+    "preview_url": "https://raw.githubusercontent.com/rupeshs/verity/12954e3da84dda8c00e7c9487c1a35a3f4968906/docs/images/verity-screenshot.png",
+    "license": "Open Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Open Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Andi",
+    "url": "https://andisearch.com/",
+    "date": "2022-03-28",
+    "info_url": "https://news.ycombinator.com/item?id=30832589",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Consensus",
+    "url": "https://consensus.app/",
+    "date": "2022-09-08",
+    "info_url": "https://www.producthunt.com/products/consensus-2/launches",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "SciSpace",
+    "url": "https://typeset.io",
+    "date": "2022-11-23",
+    "info_url": "https://www.producthunt.com/products/typeset/launches",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Perplexity",
+    "url": "https://perplexity.ai",
+    "date": "2022-12-07",
+    "info_url": "https://news.ycombinator.com/item?id=33897884",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "A conversational AI search engine that provides accurate answers to complex questions using large language models."
+  },
+  {
+    "name": "You.com",
+    "url": "http://you.com",
+    "date": "2022-12-23",
+    "info_url": "https://news.ycombinator.com/item?id=34110738",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "A search engine built on AI that provides users with a customizable and private search experience."
+  },
+  {
+    "name": "Komo",
+    "url": "https://komo.ai/",
+    "date": "2023-01-18",
+    "info_url": "https://news.ycombinator.com/item?id=34421831",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Phind",
+    "url": "https://www.phind.com/",
+    "date": "2023-02-21",
+    "info_url": "https://news.ycombinator.com/item?id=34884338",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "An AI search engine for developers, optimized for answering technical questions with code examples."
+  },
+  {
+    "name": "DuckDuckGo",
+    "url": "https://duckduckgo.com/",
+    "date": "2023-03-08",
+    "info_url": "https://spreadprivacy.com/duckassist-launch/",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Kagi FastGPT",
+    "url": "https://kagi.com/fastgpt",
+    "date": "2023-04-26",
+    "info_url": "https://news.ycombinator.com/item?id=35719482",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Pi",
+    "url": "https://pi.ai/",
+    "date": "2023-05-02",
+    "info_url": "https://www.forbes.com/sites/alexkonrad/2023/05/02/inflection-ai-ex-deepmind-launches-pi-chatbot/",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Liner",
+    "url": "https://getliner.com/",
+    "date": "2023-05-18",
+    "info_url": "https://x.com/liner_app/status/1659030782969810945",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Waldo",
+    "url": "https://www.waldo.fyi/",
+    "date": "2023-07-02",
+    "info_url": "https://www.fastcompany.com/90841992/meet-waldo-a-new-search-engine-that-lets-you-hyper-tune-your-queries",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Tiangong",
+    "url": "https://www.tiangong.cn/",
+    "date": "2023-07-20",
+    "info_url": "https://stock.stockstar.com/RB2023090800017268.shtml",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Doubao AI",
+    "url": "https://www.doubao.com/",
+    "date": "2023-08-31",
+    "info_url": "https://techcrunch.com/2023/08/31/chinese-users-can-finally-try-their-homegrown-chatgpt-equivalents/",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Kimi",
+    "url": "https://kimi.ai/",
+    "date": "2023-10-15",
+    "info_url": "https://en.wikipedia.org/wiki/Moonshot_AI",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Microsoft Copilot",
+    "url": "https://copilot.microsoft.com/",
+    "date": "2023-11-15",
+    "info_url": "https://blogs.bing.com/search/november-2023/our-vision-to-bring-microsoft-copilot-to-everyone-and-more",
+    "license": "Closed Source",
+    "tags": [
+      "Chat"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Gemini",
+    "url": "https://gemini.google.com/",
+    "date": "2023-12-07",
+    "info_url": "https://www.producthunt.com/products/gemini-6/launches",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Google's most capable AI model, integrated into search and other products for advanced assistance."
+  },
+  {
+    "name": "Poe Web-Search",
+    "url": "https://poe.com/Web-Search",
+    "date": "2023-12-27",
+    "info_url": "https://www.linkedin.com/feed/update/urn:li:activity:7113212433074135040/",
+    "license": "Closed Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "aoyo.ai",
+    "url": "https://aoyo.ai/",
+    "date": "2024-01-04",
+    "info_url": "https://www.producthunt.com/products/aoyo-ai/launches",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "360AI",
+    "url": "https://so.360.com/",
+    "date": "2024-01-24",
+    "info_url": "https://so.360.com/agreement/privacy",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Msty",
+    "url": "https://msty.app/",
+    "date": "2024-01-25",
+    "info_url": "https://news.ycombinator.com/item?id=39126200",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Arc Search",
+    "url": "https://arc.net/search",
+    "date": "2024-01-29",
+    "info_url": "https://arc.net/blog/arc-search",
+    "license": "Closed Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Le Chat Mistral",
+    "url": "https://chat.mistral.ai/",
+    "date": "2024-02-26",
+    "info_url": "https://mistral.ai/news/le-chat-mistral/",
+    "license": "Closed Source",
+    "tags": [
+      "Chat"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Xdash AI",
+    "url": "https://www.xdash.ai/",
+    "date": "2024-02-27",
+    "info_url": "https://community.deeplearning.ai/t/xdash-a-free-ai-powered-real-time-search-engine-https-www-xdash-ai/579309",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "ThinkAny",
+    "url": "https://thinkany.ai/",
+    "date": "2024-03-22",
+    "info_url": "https://x.com/thinkanyai/status/1771073443271766193",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Metaso.cn",
+    "url": "https://metaso.cn/",
+    "date": "2024-03-27",
+    "info_url": "https://blog.csdn.net/qq_46106285/article/details/137062200",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Yuewen",
+    "url": "https://yuewen.cn/",
+    "date": "2024-04-02",
+    "info_url": "https://www.1ai.net/en/6956.html",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Brave Search",
+    "url": "https://search.brave.com",
+    "date": "2024-04-17",
+    "info_url": "https://brave.com/blog/answer-with-ai/",
+    "license": "Closed Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "A private, independent search engine that uses AI to provide summarized answers and relevant results."
+  },
+  {
+    "name": "Correkt.ai",
+    "url": "https://correkt.ai/",
+    "date": "2024-04-25",
+    "info_url": "https://dailynexus.com/2024-05-16/making-sure-its-correkt-a-group-of-ucsb-students-set-out-to-revolutionize-the-ethics-of-ai-chatbots/",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Venice",
+    "url": "https://venice.ai/",
+    "date": "2024-05-10",
+    "info_url": "https://x.com/ErikVoorhees/status/1788955538933575932",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "HolmesBot",
+    "url": "https://app.holmesbot.com/",
+    "date": "2024-05-27",
+    "info_url": "https://medium.com/@Holmesbot/new-ai-revolutionizes-research-holmesbot-a5c63a04a269",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "MixMyAI",
+    "url": "https://mixmyai.com/",
+    "date": "2024-05-27",
+    "info_url": "https://www.reddit.com/r/SideProject/comments/1d20yb8/introducing_mixmyai/",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Duck.ai",
+    "url": "https://duck.ai/",
+    "date": "2024-06-06",
+    "info_url": "https://www.cnet.com/tech/services-and-software/duckduckgo-announces-free-private-access-to-some-ai-chatbots/",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Genspark",
+    "url": "https://www.genspark.ai/",
+    "date": "2024-06-18",
+    "info_url": "https://techcrunch.com/2024/06/18/genspark-is-the-latest-attempt-at-an-ai-powered-search-engine/",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "AyeSoul",
+    "url": "https://ayesoul.com/",
+    "date": "2024-06-20",
+    "info_url": "https://ayesoul.com/about/soul-x3",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Monica Search",
+    "url": "https://monica.so/",
+    "date": "2024-06-24",
+    "info_url": "https://apps.apple.com/us/app/monica-search-ai-search-gpt/id6503940969",
+    "license": "Closed Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Devv.AI",
+    "url": "https://devv.ai",
+    "date": "2024-06-24",
+    "info_url": "https://www.producthunt.com/products/devv-ai/launches",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Miku AI",
+    "url": "https://hellomiku.com/",
+    "date": "2024-07-09",
+    "info_url": "https://www.reddit.com/r/AISearchEngine_miku/",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Exa Search",
+    "url": "https://exa.ai/search",
+    "date": "2024-07-16",
+    "info_url": "https://techcrunch.com/2024/07/16/exa-raises-17m-lightspeed-nvidia-ycombinator-google-ai-models/",
+    "license": "Closed Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "uncovr",
+    "url": "https://uncovr.app/",
+    "date": "2024-07-29",
+    "info_url": "https://x.com/vishyfishy2/status/1818044140145492008",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Compute",
+    "url": "https://compute.hyper.space/",
+    "date": "2024-08-06",
+    "info_url": "https://techcrunch.com/2024/08/06/hyperspace-is-building-custom-instances-to-accelerate-database-searches/",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Stellar",
+    "url": "https://stellar.chatastra.ai/",
+    "date": "2024-08-13",
+    "info_url": "https://docs.chatastra.ai/changelog/stellar",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "GigaBrain",
+    "url": "https://thegigabrain.com/",
+    "date": "2024-08-14",
+    "info_url": "https://www.producthunt.com/products/gigabrain-2/launches",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Felo",
+    "url": "https://felo.ai/",
+    "date": "2024-09-04",
+    "info_url": "https://www.globenewswire.com/news-release/2024/09/04/2940745/0/en/Felo-AI-Search-Engine-Launches-Revolutionizing-Global-Information-Access.html",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "iAsk Ai",
+    "url": "http://iask.ai",
+    "date": "2024-09-11",
+    "info_url": "https://blog.iask.ai/hey-were-iask-ai-903c3dcdec39",
+    "license": "Closed Source",
+    "tags": [
+      "Chat"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "AI Hay",
+    "url": "https://ai-hay.vn/",
+    "date": "2024-09-12",
+    "info_url": "https://www.washingtonpost.com/creativegroup/stage/aws/start-ups-shaping-the-future-of-generative-ai/",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Kagi Assistant",
+    "url": "https://kagi.com/welcome/assistant",
+    "date": "2024-09-24",
+    "info_url": "https://blog.kagi.com/announcing-assistant",
+    "license": "Closed Source",
+    "tags": [
+      "Chat"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Deepfind",
+    "url": "https://www.deepfind.co/",
+    "date": "2024-10-14",
+    "info_url": "https://community.openai.com/t/deepfind-a-privacy-first-ai-search-engine/978428",
+    "license": "Closed Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "ChatGPT Search",
+    "url": "https://chatgpt.com/?hints=search",
+    "date": "2024-10-31",
+    "info_url": "https://openai.com/index/introducing-chatgpt-search/",
+    "license": "Closed Source",
+    "tags": [
+      "Search",
+      "Chat"
+    ],
+    "description": "OpenAI's search capabilities integrated directly into ChatGPT for real-time web access."
+  },
+  {
+    "name": "DeepSeek Chat",
+    "url": "https://chat.deepseek.com/",
+    "date": "2024-12-10",
+    "info_url": "https://www.reddit.com/r/LocalLLaMA/comments/1hazh68/web_search_is_now_available_on_chatdeepseekcom_an/",
+    "license": "Closed Source",
+    "tags": [
+      "Search",
+      "Chat"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Hika",
+    "url": "https://hika.fyi",
+    "date": "2024-12-10",
+    "info_url": "https://www.reddit.com/r/SideProject/comments/1hchgmx/introducing_hika_ai_a_free_ai_search_engine_for/",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Gemini Deep Research",
+    "url": "https://gemini.google/advanced",
+    "date": "2024-12-11",
+    "info_url": "https://blog.google/products/gemini/google-gemini-deep-research/",
+    "license": "Closed Source",
+    "tags": [
+      "Search"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Graphthem",
+    "url": "https://graphthem.com/",
+    "date": "2024-12-29",
+    "info_url": "https://news.ycombinator.com/item?id=42540979",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "T3 Chat",
+    "url": "https://t3.chat/",
+    "date": "2025-01-10",
+    "info_url": "https://x.com/theo/status/1877826499031777568",
+    "license": "Closed Source",
+    "tags": [
+      "Chat"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Qwen Chat",
+    "url": "https://chat.qwen.ai/",
+    "date": "2025-01-24",
+    "info_url": "https://x.com/Alibaba_Qwen/status/1882818582758961351",
+    "license": "Closed Source",
+    "tags": [
+      "Chat"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "ChatGPT Deep Research",
+    "url": "https://chatgpt.com/",
+    "date": "2025-02-02",
+    "info_url": "https://openai.com/index/introducing-deep-research/",
+    "license": "Closed Source",
+    "tags": [
+      "Search",
+      "Chat"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Ithy",
+    "url": "https://ithy.com/",
+    "date": "2025-02-26",
+    "info_url": "https://www.reddit.com/r/ChatGPTPro/comments/1iyjxhi/i_united_deepseek_r1_with_other_ais_to_make_a/",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "ColomboAI",
+    "url": "https://colomboai.com/",
+    "date": "2025-02-27",
+    "info_url": "https://www.producthunt.com/products/colomboai/launches",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Lumigo",
+    "url": "https://lumigo.ai/",
+    "date": "2025-02-28",
+    "info_url": "https://labs.lumigo.ai/",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "LMArena",
+    "url": "https://lmarena.ai/",
+    "date": "2025-04-14",
+    "info_url": "https://news.lmarena.ai/introducing-the-search-arena-evaluating-search-enabled-ai/",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Omnexio",
+    "url": "https://omnexio.ai/",
+    "date": "2025-05-11",
+    "info_url": "https://omnexio.ai/pages/privacy-policy",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Lumo",
+    "url": "https://lumo.proton.me/",
+    "date": "2025-07-23",
+    "info_url": "https://proton.me/blog/lumo-ai",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Z.ai",
+    "url": "https://chat.z.ai/",
+    "date": "2025-07-28",
+    "info_url": "https://x.com/Zai_org/status/1949721032970903651",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "MiroThinker",
+    "url": "https://dr.miromind.ai/",
+    "date": "2025-08-07",
+    "info_url": "https://miromind.ai/blog/miromind-open-deep-research",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "YouTopia",
+    "url": "https://youtopia.page/",
+    "date": "2025-08-25",
+    "info_url": "https://www.instagram.com/p/DNGyGnYMLzr/",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  },
+  {
+    "name": "Yahoo Scout",
+    "url": "https://scout.yahoo.com/",
+    "date": "2026-01-27",
+    "info_url": "https://www.yahooinc.com/press/introducing-yahoo-scout-a-new-ai-answer-engine",
+    "license": "Closed Source",
+    "tags": [
+      "General"
+    ],
+    "description": "Advanced Closed Source AI tool for web search and information retrieval."
+  }
+]
